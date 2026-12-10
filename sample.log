@@ -1,0 +1,15 @@
+2026-10-05T10:15:30Z INFO Application started
+2026-10-05T10:16:00Z WARN Disk space is low
+2026-10-05T10:16:30Z ERROR Database connection failed
+2026-10-05T10:17:00Z INFO User signed in
+2026-10-05T10:18:00Z ERROR Request timed out
+2026-10-05T10:19:00Z ERROR Database connection failed
+
+not-a-valid-log-line
+2026-02-30T10:20:00Z ERROR Invalid date should be rejected
+2026-10-05T10:21:00Z WARN Retrying connection
+2026-10-05T10:22:00Z ERROR Request timed out
+2026-10-05T10:23:00Z INFO Health check passed
+2026-10-05T10:24:00Z DEBUG Cache refreshed
+2026-10-05T10:25:00Z ERROR Disk read failed
+2026-10-05T10:26:00Z INFO Shutdown requested
