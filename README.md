@@ -33,4 +33,4 @@ node detect-repeated-errors.js < sample.log
 Each command prints a JSON array to standard output. For example, the parser
 returns an object with `timestamp`, `level`, and `message` for a valid line,
 `null` for an empty line, or `{"error":"Parse error"}` for a malformed line.
-# Log-Statistics-Mini-Analyzer
+
